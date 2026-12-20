@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <title>AzaxALL — AI workspace</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="/" aria-label="AzaxALL home">
+        <span class="brand-mark">A</span>
+        <span>azax<span class="brand-light">all</span></span>
+      </a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav aria-label="Main navigation">
+        <a class="nav-item active" href="#overview"><span class="nav-icon">◈</span> Overview</a>
+        <a class="nav-item" href="#capabilities"><span class="nav-icon">✳</span> Capabilities</a>
+        <a class="nav-item" href="#integrations"><span class="nav-icon">⌘</span> Integrations</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-card">
+          <span class="status-dot"></span>
+          <div><strong>Agent foundation</strong><small>Local workspace</small></div>
+        </div>
+        <div class="profile"><span class="avatar">S</span><span><strong>Suman</strong><small>Personal workspace</small></span><span class="more">···</span></div>
+      </div>
+    </aside>
+
+    <main id="overview">
+      <header class="topbar">
+        <div class="breadcrumbs">Workspace <span>/</span> Overview</div>
+        <div class="top-actions"><span class="api-state"><i></i> <span id="api-status">Connecting</span></span><button class="icon-button" aria-label="Notifications">♧</button></div>
+      </header>
+
+      <section class="welcome">
+        <div class="eyebrow"><span class="spark">✳</span> YOUR AI WORKSPACE</div>
+        <h1>Make room for<br><span>what's next.</span></h1>
+        <p>One place to build, think, and get things done.<br>AzaxALL is getting ready for your next big idea.</p>
+        <a class="primary-button" href="#capabilities">Explore capabilities <span>↗</span></a>
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+      </section>
+
+      <section class="section" id="capabilities">
+        <div class="section-heading">
+          <div><div class="eyebrow">YOUR TOOLKIT</div><h2>Built to help you do more</h2></div>
+          <span class="count" id="capability-count">Loading</span>
+        </div>
+        <div class="capability-grid" id="capability-grid" aria-live="polite">
+          <div class="loading-card">Loading capability catalog…</div>
+        </div>
+      </section>
+
+      <section class="integration-section" id="integrations">
+        <div><div class="eyebrow">CONNECTED WORKFLOWS</div><h2>Fits into your world</h2><p>Connect the tools you already use when integrations are configured.</p></div>
+        <div class="integration-list">
+          <div class="integration"><span class="integration-icon mcp">M</span><span><strong>MCP servers</strong><small>Flexible tool connections</small></span><span class="coming">Planned</span></div>
+          <div class="integration"><span class="integration-icon jira">J</span><span><strong>Jira</strong><small>Issues and project context</small></span><span class="coming">Planned</span></div>
+          <div class="integration"><span class="integration-icon tools">↗</span><span><strong>External tools</strong><small>Bring your workflow together</small></span><span class="coming">Planned</span></div>
+        </div>
+      </section>
+      <footer><span>AzaxALL</span><span>AI workspace foundation <b>·</b> Built for what's next</span></footer>
+    </main>
+  </div>
+</body>
+</html>
